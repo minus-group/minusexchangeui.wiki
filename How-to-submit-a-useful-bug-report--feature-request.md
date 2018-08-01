@@ -5,8 +5,11 @@ First, thank you many times over for taking the time to file a bug. For the repo
 I'm submitting a...
 
 `[ ] Regression (a behavior that used to work and stopped working in a new release)
+
 [ ] Bug report  
+
 [X] Feature request
+
 [ ] Documentation issue or request`
 
 ## Current behavior
