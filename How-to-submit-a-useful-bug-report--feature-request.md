@@ -39,3 +39,11 @@ Others:
 Related issues (include links)
 
 ## Implementation suggestion (Feature Request):
+
+# Acceptable Bug Reports
+All!
+
+# Acceptable Feature Requests
+* UI/UX improvements
+* Adding of components
+(Major Features like Margin Trading, Fiat Deposit are not accepted)
